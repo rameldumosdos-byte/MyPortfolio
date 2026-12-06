@@ -248,13 +248,13 @@ const projects = {
             "Healthway Cancer Care is a proposed digital healthcare management platform designed to improve patient coordination and streamline cancer care services through a dedicated patient portal and administrative management system. The proposed solution focuses on patient information management, treatment scheduling, appointment coordination, automated notifications, and centralized healthcare workflows.",
 
         technologies: [
-            "Patient Portal",
-            "Admin Dashboard",
-            "Patient Records Management",
-            "Treatment Scheduling",
-            "Email & SMS Notifications",
-            "Scheduling Visualization",
-            "Analytics Dashboard"
+            "PHP",
+            "MySQL",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Chart.js",
+            "APIs"
         ],
 
         status:
