@@ -1,3 +1,4 @@
+
 /* =========================================================
    PROJECT MODAL
 ========================================================= */
@@ -189,7 +190,7 @@ const projects = {
         disclosure:
             "This project contains business-specific functionality, operational workflows, and information. Because of its business nature, the original system and its internal functionality are not publicly available.",
 
-        repository: "https://github.com/rameldumosdos-byte/audisa-system-documentation",
+        repository: "#",
 
         clone: "pages/audisa.html"
 
@@ -227,6 +228,44 @@ const projects = {
         repository: "#",
 
         clone: "pages/audisa-main.html"
+
+    },
+
+
+    /* =====================================================
+       HEALTHWAY CANCER CARE
+    ===================================================== */
+
+    "healthway-cancer-care": {
+
+        label: "Healthcare Management System Proposal",
+
+        title: "Healthway Cancer Care",
+
+        image: "images/health.png",
+
+        description:
+            "Healthway Cancer Care is a proposed digital healthcare management platform designed to improve patient coordination and streamline cancer care services through a dedicated patient portal and administrative management system. The proposed solution focuses on patient information management, treatment scheduling, appointment coordination, automated notifications, and centralized healthcare workflows.",
+
+        technologies: [
+            "Patient Portal",
+            "Admin Dashboard",
+            "Patient Records Management",
+            "Treatment Scheduling",
+            "Email & SMS Notifications",
+            "Scheduling Visualization",
+            "Analytics Dashboard"
+        ],
+
+        status:
+            "Healthcare System Proposal",
+
+        disclosure:
+            "The proposed platform consists of two main interfaces. The Patient Portal is designed to provide patients with access to their profiles, relevant patient information, treatment schedules, and upcoming therapy appointments. The Administrative Management Portal is intended to help healthcare staff manage patient records, coordinate treatment schedules, monitor appointments, and oversee administrative workflows. Additional proposed features include visual scheduling management, email and SMS notifications for upcoming therapy sessions, and analytics for operational monitoring. The project aims to improve patient coordination, scheduling efficiency, and healthcare administrative processes through a centralized digital platform.",
+
+        repository: "#",
+
+        clone: "pages/healthway-landingpage.html"
 
     }
 
@@ -408,13 +447,19 @@ document.addEventListener(
 /* =========================================================
    DISCLOSURE CHEVRON
 ========================================================= */
+
 function toggleProjectDisclosure() {
 
-    const disclosure = document.querySelector(".project-disclosure");
+    const disclosure =
+        document.querySelector(".project-disclosure");
+
 
     if (!disclosure) {
+
         return;
     }
 
+
     disclosure.classList.toggle("open");
+
 }
